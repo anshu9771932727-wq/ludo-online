@@ -67,7 +67,7 @@ const ST = [[402, 1650], [778, 566], [662, 1978], [1330, 1302], [1802, 1150], [1
 const VENTS = [[378, 1118], [782, 978], [1702, 1402], [3950, 850], [4726, 1194], [3702, 2450], [1750, 1802], [722, 1950]];
 const LP = [1894, 1942], RP = [[450, 1502], [930, 1002]], SPAWN = [2722, 1002];
 const MAX_PLAYERS = 15, FAST_MS = 60, TICK_MS = 40;
-const CLONE_DUR_MS = 10000, CLONE_CD_SEC = 60;
+const CLONE_DUR_MS = 30000, CLONE_CD_SEC = 60;
 
 /* ================= protected username anti-impersonation ================= */
 const PROTECTED_NAME = 'anshu';
