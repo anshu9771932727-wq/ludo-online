@@ -222,7 +222,7 @@ const CONFUSABLE_MAP = {
 const ANSHU_VARIANTS = [
   'anshu', 'ansho', 'anshew', 'anshue', 'anshv', 'ansyu',
   'ansuh', 'anhsu', 'ashnu', 'enshu', 'unshu', 'onshu',
-  'anchu', 'ahnsu', 'anshiu', 'anshuw', 'anxhu', 'anzhu'
+  'anchu', 'ahnsu', 'anshiu', 'anshuw', 'anxhu', 'anzhu','nsu','nusu','ashu','susu','nsi','nsa'
 ];
 
 function stripInvisible(str) {
