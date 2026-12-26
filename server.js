@@ -1003,5 +1003,5 @@ setInterval(() => {
   });
   rooms.forEach(r => auditRoomUsernames(r));
 }, 25000);
-
+require('./carrom-server')(server);
 server.listen(process.env.PORT || 3000, () => console.log('Traitor Station server is running'));
