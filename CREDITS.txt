@@ -1,0 +1,11 @@
+Model Information:
+* title:	TDM pubg
+* source:	https://sketchfab.com/3d-models/tdm-pubg-06e7390a237540289ac7609cfe8bf31d
+* author:	khyrallah2020 (https://sketchfab.com/khyralla1h2020)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "TDM pubg" (https://sketchfab.com/3d-models/tdm-pubg-06e7390a237540289ac7609cfe8bf31d) by khyrallah2020 (https://sketchfab.com/khyralla1h2020) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

@@ -1,0 +1,21 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"><title>Drop Squad TDM</title>
+<style>body{margin:0;overflow:hidden;background:#111;color:#fff;font:14px sans-serif;touch-action:none;user-select:none}
+canvas{display:block}div.h{position:fixed;text-shadow:0 1px 3px #000}#top{top:6px;width:100%;text-align:center;font-size:18px}#feed{top:8px;right:8px;text-align:right}
+#hp{bottom:8px;width:100%;text-align:center;font-size:18px}#x{left:50%;top:50%;transform:translate(-50%,-50%);font-size:22px}
+#menu,#board{position:fixed;inset:5% 15%;background:#000d;padding:16px;overflow:auto;border-radius:8px}label{display:block;margin:6px 0}
+button{background:#fff3;color:#fff;border:1px solid #fff8;border-radius:8px;padding:10px}.t{position:fixed;width:58px;height:58px}
+#stick{position:fixed;left:30px;bottom:30px;width:120px;height:120px;border:2px solid #fff6;border-radius:50%}td{padding:2px 10px}</style>
+<div class=h id=top></div><div class=h id=feed></div><div class=h id=hp></div><div class=h id=x>+</div><div id=touch></div>
+<button id=gear style="position:fixed;left:8px;top:8px">⚙</button><div id=board hidden></div>
+<div id=menu><h2>Drop Squad TDM · 4v4, first to 40</h2>
+<label>Name <input id=name value=Player></label><label>Team <select id=team><option value=0>Blue<option value=1>Red</select></label>
+<label>Gun <select id=gun><option value=0>AR 5.56<option value=1>AK 7.62<option value=2>SMG .45<option value=3>Sniper</select></label>
+<label>Look sensitivity <input type=range id=sens min=.3 max=3 step=.1 value=1></label><label>ADS sensitivity <input type=range id=ads min=.2 max=2 step=.1 value=.7></label>
+<label><input type=checkbox id=gyro> Gyroscope (phone)</label><label>Gyro sensitivity <input type=range id=gs min=.3 max=4 step=.1 value=1.5></label>
+<label><input type=checkbox id=inv> Invert vertical</label><label>Field of view <input type=range id=fov min=60 max=100 value=75></label>
+<label>Graphics <select id=gfx><option value=0>Smooth<option value=1 selected>Balanced<option value=2>HDR Ultra</select></label>
+<label>Volume <input type=range id=vol min=0 max=1 step=.1 value=.6></label><button id=play disabled>Loading map…</button>
+<p>PC: WASD, Shift run, Space jump, C crouch, Z prone, mouse fire/right-click aim, R reload, G grenade, 1-4 gun, Tab scores.</p>
+<small>Map: "TDM pubg" by khyrallah2020, CC-BY-4.0 (see CREDITS.txt)</small></div>
+<script type=importmap>{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type=module src=game.js></script>
